@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(248, 248, 244);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.menu {
+    padding: 10px;
+    border-bottom: 1px solid #000000;
+    margin: 0 auto;
+    text-align: center;
+}
+.title {
+    display: inline;
+    font-size: 24px;
+    font-weight: bold;
+}
